@@ -82,34 +82,52 @@
 
 <table width="100%">
   <tr>
-    <td width="28%" valign="top"><b>⚡ <a href="https://github.com/kestra-io">Kestra</a></b><br/><sub>Workflow Orchestration</sub></td>
+    <td width="28%" valign="top"><b><a href="https://github.com/kestra-io">Kestra</a></b><br/><sub>Workflow Orchestration</sub></td>
     <td width="72%">
-      <b>300+ PRs</b> across core blueprints and cloud/database plugins:<br/><br/>
+      <b>Kestra Open-Source Contributor (350+ PRs)</b> — Core blueprints and cloud/database plugins:<br/><br/>
       <a href="https://github.com/kestra-io/blueprints/pulls?q=is%3Apr+state%3Aclosed+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Blueprints-300%2B_PRs-8405FF?style=flat-square&logo=github&logoColor=white" /></a>
-      <a href="https://github.com/kestra-io/plugin-gcp/pulls?q=is%3Apr+state%3Aclosed+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Plugin_GCP-6_PRs-4285F4?style=flat-square&logo=googlecloud&logoColor=white" /></a>
+      <a href="https://github.com/kestra-io/plugin-gcp/pulls?q=is%3Apr+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Plugin_GCP-10_Merged_%7C_1_Open-4285F4?style=flat-square&logo=googlecloud&logoColor=white" /></a>
       <a href="https://github.com/kestra-io/plugin-supabase/pulls?q=is%3Apr+state%3Aclosed+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Plugin_Supabase-1_PR-3ECF8E?style=flat-square&logo=supabase&logoColor=white" /></a>
       <a href="https://github.com/kestra-io/plugin-googleworkspace/pulls?q=is%3Apr+state%3Aclosed+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Google_Workspace-1_PR-EA4335?style=flat-square&logo=google&logoColor=white" /></a>
+      <ul>
+        <li><b>Cloud & AI Features:</b> Architected the end-to-end <b>GCP Billing</b> sub-module (<code>BillingExportQuery</code>, <code>BudgetAlertTrigger</code>, <code>GetBudget</code>, <code>ListBillingAccounts</code>), added <b>BigQuery Table Snapshots</b> (<code>CreateSnapshot</code>), and integrated <b>Vertex AI Embeddings</b> (<code>text-embedding-005</code>).</li>
+        <li><b>Distributed Resilience:</b> Fixed <code>InterruptedException</code> state loss on completed BigQuery jobs, unlocked multi-hour query retries by removing the 15-min timeout cap, and hardened transient gRPC/HTTP2 dropout recovery.</li>
+        <li><b>SDK & Data Correctness:</b> Fixed <b>Cloud Spanner</b> <code>ARRAY&lt;JSON&gt;</code>/<code>ARRAY&lt;BYTES&gt;</code> deserialization, <b>Vertex AI Gemini</b> safety-block crashes, <b>Firestore</b> immutable query chaining, <b>GCS</b> partition bracket URI decoding, and BigQuery Pebble double-rendering.</li>
+      </ul>
     </td>
   </tr>
   <tr>
-    <td valign="top"><b>🕸️ <a href="https://github.com/meshery">Meshery (CNCF)</a></b><br/><sub>Cloud Native Management</sub></td>
+    <td valign="top"><b><a href="https://github.com/meshery">Meshery (CNCF)</a></b><br/><sub>Cloud Native Management</sub></td>
     <td>
-      <b>Certified Meshery Contributor</b> : contributing across UI, server & Kubernetes operator:<br/><br/>
-      <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+state%3Aclosed+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Meshery_Core-10%2B_PRs-00B39F?style=flat-square&logo=cncf&logoColor=white" /></a>
-      <a href="https://github.com/meshery/meshery-operator/pulls?q=is%3Apr+state%3Aclosed+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Meshery_Operator-1_PR-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /></a>
+      <b>Certified Meshery Contributor (35+ PRs)</b> — Server fixes, API validation & Kubernetes controller fixes:<br/><br/>
+      <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+state%3Aclosed+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Meshery_Core-25%2B_PRs-00B39F?style=flat-square&logo=cncf&logoColor=white" /></a>
+      <a href="https://github.com/meshery/meshery-operator/pulls?q=is%3Apr+state%3Aclosed+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Meshery_Operator-10%2B_PRs-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /></a>
+      <ul>
+        <li><b>Meshery Core:</b> Contributed 25+ PRs focused on backend server fixes and core platform stability.</li>
+        <li><b>Meshery Operator:</b> Contributed 10+ PRs resolving Kubernetes API validation issues and controller reconciliation fixes.</li>
+      </ul>
     </td>
   </tr>
   <tr>
-    <td valign="top"><b>📐 <a href="https://github.com/stdlib-js/stdlib">stdlib.js</a></b><br/><sub>Scientific Numerical Library</sub></td>
+    <td valign="top"><b><a href="https://github.com/stdlib-js/stdlib">stdlib.js</a></b><br/><sub>Scientific Numerical Library</sub></td>
     <td>
       Core mathematical & numerical standard library contributions for JavaScript/Node.js:<br/><br/>
       <a href="https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+is%3Amerged+author%3AAmansingh0807"><img src="https://img.shields.io/badge/stdlib.js-55%2B_Merged_PRs-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /></a>
     </td>
   </tr>
   <tr>
-    <td valign="top"><b>☸️ CNCF Ecosystem</b><br/><sub>Multi-Cluster & Batch</sub></td>
+    <td valign="top"><b><a href="https://github.com/volcano-sh/kthena">Volcano (Kthena)</a></b><br/><sub>AI / LLM Inference & Batch</sub></td>
     <td>
-      Active issue triage & ongoing contributions in <b><a href="https://github.com/volcano-sh/volcano">Volcano</a></b> and <b><a href="https://github.com/karmada-io/karmada">Karmada</a></b>
+      <b>Volcano (Kthena) Contributor</b> — <i>Worked across fixes on router</i>:<br/><br/>
+      <a href="https://github.com/volcano-sh/kthena/pulls?q=is%3Apr+state%3Aclosed+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Volcano_Kthena-2_PRs-FF6F00?style=flat-square&logo=cncf&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Active PRs & Triage</b><br/><sub>AI Agents & Multi-Cluster</sub></td>
+    <td>
+      Ongoing open PRs and active issue triage across cloud-native & AI ecosystems:<br/><br/>
+      <a href="https://github.com/google/adk-java/pulls?q=is%3Apr+is%3Aopen+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Google_ADK--Java-2_Open_PRs-4285F4?style=flat-square&logo=google&logoColor=white" /></a>
+      <a href="https://github.com/karmada-io/karmada/pulls?q=is%3Apr+is%3Aopen+author%3AAmansingh0807"><img src="https://img.shields.io/badge/Karmada-1_Open_PR-326CE5?style=flat-square&logo=cncf&logoColor=white" /></a>
     </td>
   </tr>
 </table>
@@ -128,6 +146,7 @@
 
 ### 🎖️ Certifications & Badges
 
+<h3 align="center"> Cloud & Others</h3>
 
 <div align="center">
   <table align="center">
@@ -140,29 +159,11 @@
         <b>Google Cloud ACE</b>
       </td>
       <td align="center" width="210">
-        <a href="https://cloud.layer5.io/user/e915fe11-cd37-4701-9e66-2390ed7f3aae?tab=badges&badge=certified-meshery-contributor">
-          <img src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" height="135" alt="Certified Meshery Contributor" />
+        <a href="https://www.credly.com/badges/f2dddf46-92db-49ba-a153-bedf43091e72/public_url">
+          <img src="https://images.credly.com/size/340x340/images/446d7964-730d-4361-a6e7-06c4b59f88e3/image.png" height="135" alt="Google Cloud Computing Foundations Certificate" />
         </a>
         <br />
-        <b>Meshery Contributor</b>
-      </td>
-      <td align="center" width="210">
-        <a href="https://cloud.layer5.io/user/e915fe11-cd37-4701-9e66-2390ed7f3aae?tab=badges&badge=first-design">
-          <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" height="135" alt="Meshery First Design" />
-        </a>
-        <br />
-        <b>Meshery First Design</b>
-      </td>
-    </tr>
-  </table>
-  <table align="center">
-    <tr>
-      <td align="center" width="210">
-        <a href="https://cloud.layer5.io/user/e915fe11-cd37-4701-9e66-2390ed7f3aae?tab=badges&badge=first-collaborator">
-          <img src="https://badges.layer5.io/assets/badges/first-collaborator/first-collaborator.png" height="135" alt="GitOps with Friends" />
-        </a>
-        <br />
-        <b>GitOps with Friends</b>
+        <b>Cloud Computing Foundations</b>
       </td>
       <td align="center" width="210">
         <a href="https://credentials.redis.io/94d5448d-dca6-4def-8df9-fa908aba11b8#acc.tAEBZM8V">
@@ -173,10 +174,46 @@
       </td>
     </tr>
   </table>
+</div>
+
+<h3 align="center">Meshery (Layer5)</h3>
+
+<div align="center">
+  <table align="center">
+    <tr>
+      <td align="center" width="190">
+        <a href="https://cloud.layer5.io/user/e915fe11-cd37-4701-9e66-2390ed7f3aae?tab=badges&badge=certified-meshery-contributor">
+          <img src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" height="135" alt="Certified Meshery Contributor" />
+        </a>
+        <br />
+        <b>Certified Contributor</b>
+      </td>
+      <td align="center" width="190">
+        <a href="https://cloud.layer5.io/user/e915fe11-cd37-4701-9e66-2390ed7f3aae?tab=badges&badge=first-design">
+          <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" height="135" alt="First Design" />
+        </a>
+        <br />
+        <b>First Design</b>
+      </td>
+      <td align="center" width="190">
+        <a href="https://cloud.layer5.io/user/e915fe11-cd37-4701-9e66-2390ed7f3aae?tab=badges&badge=first-collaborator">
+          <img src="https://badges.layer5.io/assets/badges/first-collaborator/first-collaborator.png" height="135" alt="GitOps with Friends" />
+        </a>
+        <br />
+        <b>GitOps with Friends</b>
+      </td>
+      <td align="center" width="190">
+        <a href="https://cloud.layer5.io/user/e915fe11-cd37-4701-9e66-2390ed7f3aae?tab=badges&badge=first-share">
+          <img src="https://badges.layer5.io/assets/badges/first-share/first-share.png" height="135" alt="Sharing is Caring" />
+        </a>
+        <br />
+        <b>Sharing is Caring</b>
+      </td>
+    </tr>
+  </table>
   <br />
   <sup><a href="https://badges.layer5.io">Explore Layer5 Badge Ecosystem</a></sup>
 </div>
-
 ---
 
 
