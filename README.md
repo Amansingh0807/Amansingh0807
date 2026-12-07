@@ -158,9 +158,9 @@
         <br />
         <b>Google Cloud ACE</b>
       </td>
-      <td align="center" width="210">
+<td align="center" width="210">
         <a href="https://www.credly.com/badges/f2dddf46-92db-49ba-a153-bedf43091e72/public_url">
-          <img src="https://images.credly.com/size/340x340/images/446d7964-730d-4361-a6e7-06c4b59f88e3/image.png" height="135" alt="Google Cloud Computing Foundations Certificate" />
+          <img src="./gcp-foundations.png" height="135" alt="Google Cloud Computing Foundations Certificate" />
         </a>
         <br />
         <b>Cloud Computing Foundations</b>
